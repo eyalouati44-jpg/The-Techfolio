@@ -1,0 +1,27 @@
+
+
+{
+    "nav": {
+        "home": "Accueil",
+        "education": "Parcours",
+        "skills": "Compétences",
+        "internships": "Stages",
+        "events": "Événements",
+        "subjects": "Matières",
+        "hobbies": "Passions",
+        "quiz": "Quiz",
+        "contact": "Contact",
+        "iit": "IIT"
+    },
+    "home": {
+        "slogan": "Driven by Curiosity, Inspired by Innovation.",
+        "greeting": "Bonjour, je suis Eya Louati !",
+        "introduction": "Diplômée en télécommunications et étudiante en première année du cycle ingénieur en informatique.",
+        "description": "Passionnée par la technologie, l’innovation et l’apprentissage continu, j’aime explorer de nouvelles idées, relever des défis et construire mon avenir dans le monde numérique."
+    },
+    "footer": {
+        "copyright": "© Eya Louati 2026 - Portfolio personnel",
+        "connect": "Let's connect! ✨"
+    }
+}
+

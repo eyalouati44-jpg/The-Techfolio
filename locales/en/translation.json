@@ -1,0 +1,26 @@
+
+
+    {
+        "nav": {
+        "home": "Home",
+        "education": "Education",
+        "skills": "Skills",
+        "internships": "Internships",
+        "events": "Events",
+        "subjects": "Courses",
+        "hobbies": "Interests",
+        "quiz": "Quiz",
+        "contact": "Contact",
+        "iit": "IIT"
+    },
+    "home": {
+        "slogan": "Driven by Curiosity, Inspired by Innovation.",
+        "greeting": "Hello, I'm Eya Louati!",
+        "introduction": "Telecommunications graduate and first-year computer engineering student.",
+        "description": "Passionate about technology, innovation and continuous learning, I love exploring new ideas, taking on challenges and building my future in the digital world."
+    },
+    "footer": {
+        "copyright": "© Eya Louati 2026 - Personal Portfolio",
+        "connect": "Let's connect! ✨"
+    }
+}

@@ -123,3 +123,4 @@ py -m http.server 8000
 ```
 
 Puis ouvrez `http://localhost:8000/accueil.html` dans le navigateur. Utilisez ensuite la navigation pour parcourir les différentes pages. Pour arrêter le serveur, revenez au terminal et appuyez sur `Ctrl+C`.
+portfolio website built with css html css 
